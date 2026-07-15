@@ -1,5 +1,9 @@
 # colorify (development version)
 
+# v1.0.0
+
+* Fixed broken URLs in documentation and README
+
 # v0.1.2
 
 * 2nd submiussion to CRAN - comments: fixed DESCRIPTION title and description, removed ::: calls, removed par() calls

@@ -1,7 +1,7 @@
 Package: colorify
 Type: Package
 Title: Intuitive Color and Palette Generation and Modification
-Version: 0.1.2
+Version: 1.0.0
 Authors@R: 
     person(given = "Maurits",
 	       family = "Unkel",
@@ -16,16 +16,16 @@ Description: A one-stop shop for intuitive and dependency-free color and palette
 URL: https://github.com/mauritsunkel/colorify,
         https://mauritsunkel.github.io/colorify/
 BugReports: https://github.com/mauritsunkel/colorify/issues
-License: Apache License 2.0
+License: Apache License (>= 2) | file LICENSE
 Encoding: UTF-8
-RoxygenNote: 7.3.3
 Config/testthat/edition: 3
 Depends: R (>= 4.3)
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0), ggplot2, circlize
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2025-11-03 12:57:20 UTC; Home
+Packaged: 2026-07-15 14:13:51 UTC; Home
 Author: Maurits Unkel [aut, cre]
 Maintainer: Maurits Unkel <mauritsunkel@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-11-06 10:10:07 UTC
+Date/Publication: 2026-07-15 14:50:16 UTC

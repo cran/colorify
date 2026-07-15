@@ -9,16 +9,20 @@ developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.re
 [![lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/colorify)](https://CRAN.R-project.org/package=colorify)
+<!--
 [![license](https://img.shields.io/github/license/mauritsunkel/colorify)](https://opensource.org/license/apache-2-0)
-![repo
-size](https://img.shields.io/github/repo-size/mauritsunkel/colorify)
-![version](https://img.shields.io/github/r-package/v/mauritsunkel/colorify)
-[![pkgdown
-site](https://img.shields.io/badge/docs-pkgdown-brown.svg)](https://mauritsunkel.github.io/colorify/)
+![repo size](https://img.shields.io/github/repo-size/mauritsunkel/colorify)
+-->
 [![R-CMD-check](https://github.com/mauritsunkel/colorify/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mauritsunkel/colorify/actions/workflows/R-CMD-check.yaml)
+[![codecov](https://app.codecov.io/gh/mauritsunkel/colorify/graph/badge.svg)](https://app.codecov.io/gh/mauritsunkel/colorify)
+[![lint](https://github.com/mauritsunkel/colorify/actions/workflows/lint.yaml/badge.svg)](https://github.com/mauritsunkel/colorify/actions/workflows/lint.yaml)
+![version](https://img.shields.io/github/r-package/v/mauritsunkel/colorify)
+![downloads](https://cranlogs.r-pkg.org/badges/grand-total/colorify)
+[![pkgdown
+site](https://img.shields.io/badge/docs-pkgdown-blue.svg)](https://mauritsunkel.github.io/colorify/)
 <!-- badges: end -->
 
-# coloRify <img src="man/figures/colorify_logo.png" align="right" height="139" alt="" />
+# coloRify <img src="vignettes/logo.png" align="right" height="139" alt="" />
 
 Are you, like me, tired of errors complaining *you need more colors than
 your palette contains*? No problem!
